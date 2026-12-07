@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "peak_lift_mm": 74.59,
+  "min_hold_lift_mm": 70.36,
+  "verified_hold_s": 1.0,
+  "bilateral_contact_until_landing": true,
+  "transfer_supported_only_by_fingers": true,
+  "final_supported_only_by_destination": true,
+  "horizontal_displacement_mm": 180.15,
+  "placement_xy_error_mm": 4.55,
+  "final_linear_speed_mm_s": 0.002,
+  "joint_peak_to_peak_deg": {
+    "J1": 13.91,
+    "J2": 20.55,
+    "J3": 30.38,
+    "J4": 51.57,
+    "wrist_x": 12.04,
+    "wrist_y": 38.08,
+    "wrist_z": 20.19,
+    "drive": 10.23,
+    "follow": 10.17
+  },
+  "measured_range_deg": {
+    "J1": [
+      -22.92,
+      -9.01
+    ],
+    "J2": [
+      -50.34,
+      -29.79
+    ],
+    "J3": [
+      -15.47,
+      14.92
+    ],
+    "J4": [
+      22.86,
+      74.43
+    ],
+    "wrist_x": [
+      -18.15,
+      -6.11
+    ],
+    "wrist_y": [
+      -19.07,
+      19.0
+    ],
+    "wrist_z": [
+      -46.22,
+      -26.03
+    ],
+    "drive": [
+      9.82,
+      20.05
+    ],
+    "follow": [
+      -20.05,
+      -9.88
+    ]
+  },
+  "all_joints_moved": true,
+  "angle_limits_respected": true,
+  "speed_limits_respected": true,
+  "peak_arm_speed_rad_s": 0.3665,
+  "peak_arm_torque_Nm": 1.533,
+  "peak_mimic_error_deg": 0.0635
+}

@@ -1,0 +1,32 @@
+{
+  "locked": {
+    "verified": 37071,
+    "invalid": 0,
+    "max_position_error_mm": 0.499988,
+    "largest_witness_shoulder_radius_m": 0.62186
+  },
+  "right_locked": {
+    "verified": 37093,
+    "invalid": 0,
+    "max_position_error_mm": 0.499988,
+    "largest_witness_shoulder_radius_m": 0.62186
+  },
+  "mobile": {
+    "verified": 40466,
+    "invalid": 0,
+    "max_position_error_mm": 0.499988,
+    "largest_witness_shoulder_radius_m": 0.62239
+  },
+  "right_mobile": {
+    "verified": 40456,
+    "invalid": 0,
+    "max_position_error_mm": 0.499988,
+    "largest_witness_shoulder_radius_m": 0.62239
+  },
+  "cooperative": {
+    "verified": 1374,
+    "invalid": 0,
+    "max_position_error_mm": 0.499648,
+    "max_orientation_error_deg": 0.148712
+  }
+}

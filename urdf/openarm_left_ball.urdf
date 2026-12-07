@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="单臂改装初版(带支架和夹爪).SLDASM">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.0812917947266772 0.389653054972762 -0.0301591280774149" rpy="0 0 0" />
+      <mass value="2.60178581056231" />
+      <inertia ixx="0.151350155270564" ixy="-0.0332449490965569" ixz="0.000121485524217387" iyy="0.0133154045043318" iyz="-0.000652358564950432" izz="0.16085813815422" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_1">
+    <inertial>
+      <origin xyz="-0.000267356108272325 -0.000566932546394949 -0.0275755152104816" rpy="0 0 0" />
+      <mass value="0.404675783974915" />
+      <inertia ixx="0.00034061974822519" ixy="-2.92887270359339E-06" ixz="-4.10258407477138E-06" iyy="0.000339082656161622" iyz="-5.78074129710746E-06" izz="0.0004555032874523" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_1" type="revolute">
+    <origin xyz="0.000550428191337902 9.94115240531279E-05 0.0597" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="link_1" />
+    <axis xyz="0 0 1" />
+    <limit effort="40" lower="-3.4907" upper="1.3963" velocity="16.755" />
+  </joint>
+  <link name="link_2">
+    <inertial>
+      <origin xyz="-0.00378834193214418 0.00978075245278598 -0.0254931309071604" rpy="0 0 0" />
+      <mass value="0.479818459261188" />
+      <inertia ixx="0.000485517577457694" ixy="9.76953316872603E-06" ixz="-2.05490859219454E-06" iyy="0.000466434575510422" iyz="5.03874036728224E-05" izz="0.000651160570365332" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_2" type="revolute">
+    <origin xyz="-0.0276526171332682 -0.00499427328856172 0.0620000000000172" rpy="0 -1.5707963267949 0" />
+    <parent link="link_1" />
+    <child link="link_2" />
+    <axis xyz="0 -0.177732145500569 0.984078901539792" />
+    <limit effort="40" lower="-3.3161" upper="0.17453" velocity="16.755" />
+  </joint>
+  <link name="link_3">
+    <inertial>
+      <origin xyz="-0.00800483140302163 -9.16651498929662E-05 -0.0364529781742021" rpy="0 0 0" />
+      <mass value="0.166845834156138" />
+      <inertia ixx="0.000208326778101981" ixy="4.52548454230773E-07" ixz="3.82806316143655E-05" iyy="0.000203963700936925" iyz="1.71999913698726E-06" izz="9.44579300440888E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_3" type="revolute">
+    <origin xyz="0 0.0699434807901578 -0.0159222955300458" rpy="1.5707963267949 1.5707963267949 0" />
+    <parent link="link_2" />
+    <child link="link_3" />
+    <axis xyz="-0.177732145500565 0 -0.984078901539793" />
+    <limit effort="27" lower="-1.5708" upper="1.5708" velocity="5.4454" />
+  </joint>
+  <link name="link_4">
+    <inertial>
+      <origin xyz="-0.00555959726739009 0.0272962601398299 -0.0420254594512143" rpy="0 0 0" />
+      <mass value="0.229016366259998" />
+      <inertia ixx="0.000701668368190615" ixy="-0.000107533458290798" ixz="-1.37177676057628E-06" iyy="0.000173505160250508" iyz="5.84203051594332E-06" izz="0.000677023999253618" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_4" type="revolute">
+    <origin xyz="-0.0273707504050836 0.0409999999994212 -0.15154815083749" rpy="-1.5707963267949 0 0" />
+    <parent link="link_3" />
+    <child link="link_4" />
+    <axis xyz="0 0 -1" />
+    <limit effort="27" lower="0" upper="2.4435" velocity="5.4454" />
+  </joint>
+  <link name="link_ball">
+    <inertial>
+      <origin xyz="0.00462977151003613 0.0103745585236053 0.0721818102840358" rpy="0 0 0" />
+      <mass value="0.248950419611194" />
+      <inertia ixx="0.000329378483839696" ixy="9.38540225558959E-06" ixz="1.82017186407415E-05" iyy="0.000307880957652382" iyz="2.52343294023428E-05" izz="0.000216589178792752" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_ball.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_ball.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_fingerdrive">
+    <inertial>
+      <origin xyz="-0.00169569390100175 0.0393379341738924 -0.00138291368042037" rpy="0 0 0" />
+      <mass value="0.0336784004598609" />
+      <inertia ixx="2.96476737402785E-05" ixy="2.99005991866102E-06" ixz="-6.81738394340142E-08" iyy="4.33142967911545E-06" iyz="-7.36792966900859E-07" izz="3.2028258348318E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_fingerdrive.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_fingerdrive.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="gripper_drive_joint" type="revolute">
+    <origin xyz="-0.0260100000012841 0.022375261503639 0.0843113004744537" rpy="1.5707963267949 0 -1.57079632673747" />
+    <parent link="link_ball" />
+    <child link="link_fingerdrive" />
+    <axis xyz="0 0 1" />
+    <limit effort="7" lower="0" upper="0.7854" velocity="5" />
+  </joint>
+  <link name="link_fingerfollow">
+    <inertial>
+      <origin xyz="0.00153642063727654 0.0461063043818966 -0.00191879105065477" rpy="0 0 0" />
+      <mass value="0.0392612520000675" />
+      <inertia ixx="4.50998721463316E-05" ixy="-5.66106490938943E-06" ixz="1.51647979916704E-07" iyy="5.90528304100644E-06" iyz="-1.41813383020259E-06" izz="4.86265514811053E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_fingerfollow.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://单臂改装初版(带支架和夹爪).SLDASM/meshes/link_fingerfollow.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="gripper_follow_joint" type="revolute">
+    <origin xyz="-0.02601 -0.013625 0.084311" rpy="1.5708 0 -1.5708" />
+    <parent link="link_ball" />
+    <child link="link_fingerfollow" />
+    <axis xyz="0 0 1" />
+    <limit effort="7" lower="-0.7854" upper="0" velocity="5" />
+    <mimic joint="gripper_drive_joint" multiplier="-1" offset="0" />
+  </joint>
+  <link name="world" />
+  <joint name="stand_mount" type="fixed">
+    <origin xyz=".02944067 .0308 .697" rpy="-1.5707963267948966 -0.178681424014376 0" />
+    <parent link="world" />
+    <child link="base_link" />
+  </joint>
+  <link name="wrist_x_frame" />
+  <joint name="wrist_x" type="revolute">
+    <origin xyz="-0.029980946446714 0.158174798175869 -0.0410000385106322" rpy="-1.57079632679489 0 0.178681424014376" />
+    <parent link="link_4" />
+    <child link="wrist_x_frame" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.523598775598299" upper="0.523598775598299" effort="3.13" velocity="17.4532925199433" />
+  </joint>
+  <link name="wrist_y_frame" />
+  <joint name="wrist_y" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="wrist_x_frame" />
+    <child link="wrist_y_frame" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.523598775598299" upper="0.523598775598299" effort="3.13" velocity="17.4532925199433" />
+  </joint>
+  <joint name="wrist_z" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="wrist_y_frame" />
+    <child link="link_ball" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14159265358979" upper="3.14159265358979" effort="2.22" velocity="17.4532925199433" />
+  </joint>
+</robot>

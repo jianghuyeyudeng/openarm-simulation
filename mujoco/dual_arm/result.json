@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "mass_kg": 0.2,
+  "peak_lift_mm": 66.99,
+  "min_hold_lift_mm": 66.11,
+  "hold_s": 1.0,
+  "hold_weight_share_pct": {
+    "left": 50.0,
+    "right": 50.0
+  },
+  "horizontal_travel_mm": 81.21,
+  "placement_xy_error_mm": 1.21,
+  "placement_angle_error_deg": 0.0,
+  "final_speed_mm_s": 0.0,
+  "four_finger_contact_in_flight": true,
+  "released_on_bench": true,
+  "arm_to_arm_contact": false,
+  "unexpected_load_contact": false,
+  "joint_limits_ok": true,
+  "speed_limits_ok": true,
+  "max_mimic_error_deg": 0.066,
+  "joint_excursion_deg": {
+    "left": {
+      "joint_1": 28.45,
+      "joint_2": 15.03,
+      "joint_3": 26.43,
+      "joint_4": 48.86,
+      "wrist_x": 5.46,
+      "wrist_y": 23.97,
+      "wrist_z": 20.48,
+      "gripper_drive_joint": 9.89,
+      "gripper_follow_joint": 9.83
+    },
+    "right": {
+      "joint_1": 28.45,
+      "joint_2": 15.03,
+      "joint_3": 26.43,
+      "joint_4": 48.86,
+      "wrist_x": 5.46,
+      "wrist_y": 23.97,
+      "wrist_z": 20.48,
+      "gripper_drive_joint": 9.89,
+      "gripper_follow_joint": 9.83
+    }
+  }
+}

@@ -1,0 +1,2147 @@
+{
+  "mujoco": "3.10.0",
+  "trials": [
+    {
+      "axis": "x",
+      "mass_g": 38,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.4508,
+      "max_relative_deg": 0.4475,
+      "hold_error_deg": 0.0,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.402236,
+        0.0,
+        -0.029419
+      ],
+      "peak_Nm": [
+        0.401292,
+        0.040595,
+        0.028878
+      ],
+      "hold_peak_Nm": [
+        0.401292,
+        0.0,
+        0.028878
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 0.349,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 250,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3518,
+      "max_relative_deg": 1.7356,
+      "hold_error_deg": 0.0,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.845216,
+        0.0,
+        -0.038518
+      ],
+      "peak_Nm": [
+        0.844543,
+        0.048246,
+        0.037956
+      ],
+      "hold_peak_Nm": [
+        0.844543,
+        9.2e-05,
+        0.037956
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 0.982,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 500,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3576,
+      "max_relative_deg": 1.6968,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -1.367599,
+        0.0,
+        -0.049248
+      ],
+      "peak_Nm": [
+        1.367235,
+        0.049449,
+        0.048576
+      ],
+      "hold_peak_Nm": [
+        1.367235,
+        0.000163,
+        0.048576
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 1.011,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 900,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.001,
+      "max_relative_mm": 0.3565,
+      "max_relative_deg": 1.7143,
+      "hold_error_deg": 0.0002,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -2.203411,
+        0.0,
+        -0.066416
+      ],
+      "peak_Nm": [
+        2.203391,
+        0.05021,
+        0.065648
+      ],
+      "hold_peak_Nm": [
+        2.203391,
+        0.000277,
+        0.065648
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 1.105,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1300,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3605,
+      "max_relative_deg": 1.7414,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.039223,
+        0.0,
+        -0.083584
+      ],
+      "peak_Nm": [
+        3.038424,
+        0.050409,
+        0.125943
+      ],
+      "hold_peak_Nm": [
+        3.038424,
+        2e-06,
+        0.082379
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 2.536,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1340,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3638,
+      "max_relative_deg": 1.7489,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.122804,
+        0.0,
+        -0.085301
+      ],
+      "peak_Nm": [
+        3.122034,
+        0.050423,
+        0.084073
+      ],
+      "hold_peak_Nm": [
+        3.122034,
+        4e-06,
+        0.084073
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.182,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1343,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3639,
+      "max_relative_deg": 1.7488,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.129073,
+        0.0,
+        -0.08543
+      ],
+      "peak_Nm": [
+        3.128303,
+        0.050424,
+        0.0842
+      ],
+      "hold_peak_Nm": [
+        3.128303,
+        4e-06,
+        0.0842
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.178,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1344,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3624,
+      "max_relative_deg": 1.7488,
+      "hold_error_deg": 0.0728,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.131162,
+        0.0,
+        -0.085473
+      ],
+      "peak_Nm": [
+        3.13,
+        0.050424,
+        0.084244
+      ],
+      "hold_peak_Nm": [
+        3.13,
+        0.000107,
+        0.084244
+      ],
+      "saturated_s": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.176,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1350,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.026,
+      "max_relative_mm": 0.3603,
+      "max_relative_deg": 1.7107,
+      "hold_error_deg": 2.5949,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.143699,
+        0.0,
+        -0.08573
+      ],
+      "peak_Nm": [
+        3.13,
+        0.050426,
+        0.084552
+      ],
+      "hold_peak_Nm": [
+        3.13,
+        0.003814,
+        0.084552
+      ],
+      "saturated_s": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.042,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1400,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.021,
+      "max_relative_mm": 0.3709,
+      "max_relative_deg": 1.7468,
+      "hold_error_deg": 15.1858,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.248176,
+        0.0,
+        -0.087876
+      ],
+      "peak_Nm": [
+        3.13,
+        0.050441,
+        0.126804
+      ],
+      "hold_peak_Nm": [
+        3.13,
+        0.022507,
+        0.08598
+      ],
+      "saturated_s": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 24.566,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1340,
+      "dt_ms": 0.5,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3588,
+      "max_relative_deg": 1.7288,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.122804,
+        0.0,
+        -0.085301
+      ],
+      "peak_Nm": [
+        3.122005,
+        0.110357,
+        0.169214
+      ],
+      "hold_peak_Nm": [
+        3.122005,
+        1e-05,
+        0.084093
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.691,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1343,
+      "dt_ms": 0.5,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3749,
+      "max_relative_deg": 1.7282,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.129073,
+        0.0,
+        -0.08543
+      ],
+      "peak_Nm": [
+        3.128477,
+        0.292579,
+        0.223277
+      ],
+      "hold_peak_Nm": [
+        3.128476,
+        0.000728,
+        0.084497
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.425,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1344,
+      "dt_ms": 0.5,
+      "passed": false,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3663,
+      "max_relative_deg": 1.7283,
+      "hold_error_deg": 0.064,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.131162,
+        0.0,
+        -0.085473
+      ],
+      "peak_Nm": [
+        3.13,
+        0.222916,
+        0.145402
+      ],
+      "hold_peak_Nm": [
+        3.13,
+        0.000132,
+        0.084263
+      ],
+      "saturated_s": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.104,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "x",
+      "mass_g": 1350,
+      "dt_ms": 0.5,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.026,
+      "max_relative_mm": 0.3724,
+      "max_relative_deg": 1.7249,
+      "hold_error_deg": 2.6283,
+      "empty_Nm": [
+        -0.322834,
+        0.0,
+        -0.027788
+      ],
+      "target_Nm": [
+        -3.143699,
+        0.0,
+        -0.08573
+      ],
+      "peak_Nm": [
+        3.13,
+        0.286443,
+        0.135352
+      ],
+      "hold_peak_Nm": [
+        3.13,
+        0.003863,
+        0.084554
+      ],
+      "saturated_s": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.404,
+      "effective_arm_m": [
+        0.213,
+        0.0,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 38,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.4508,
+      "max_relative_deg": 0.4475,
+      "hold_error_deg": 0.0,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        0.402236,
+        -0.029419
+      ],
+      "peak_Nm": [
+        0.040595,
+        0.401292,
+        0.028878
+      ],
+      "hold_peak_Nm": [
+        0.0,
+        0.401292,
+        0.028878
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 0.349,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 250,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3518,
+      "max_relative_deg": 1.7356,
+      "hold_error_deg": 0.0,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        0.845216,
+        -0.038518
+      ],
+      "peak_Nm": [
+        0.048246,
+        0.844543,
+        0.037956
+      ],
+      "hold_peak_Nm": [
+        9.2e-05,
+        0.844543,
+        0.037956
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 0.982,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 500,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3576,
+      "max_relative_deg": 1.6968,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        1.367599,
+        -0.049248
+      ],
+      "peak_Nm": [
+        0.049449,
+        1.367235,
+        0.048576
+      ],
+      "hold_peak_Nm": [
+        0.000163,
+        1.367235,
+        0.048576
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 1.011,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 900,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.001,
+      "max_relative_mm": 0.3565,
+      "max_relative_deg": 1.7143,
+      "hold_error_deg": 0.0002,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.203411,
+        -0.066416
+      ],
+      "peak_Nm": [
+        0.05021,
+        2.203391,
+        0.065648
+      ],
+      "hold_peak_Nm": [
+        0.000277,
+        2.203391,
+        0.065648
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 1.105,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1300,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3605,
+      "max_relative_deg": 1.7414,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.039223,
+        -0.083584
+      ],
+      "peak_Nm": [
+        0.050409,
+        3.038424,
+        0.125943
+      ],
+      "hold_peak_Nm": [
+        2e-06,
+        3.038424,
+        0.082379
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 2.536,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1340,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3638,
+      "max_relative_deg": 1.7489,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.122804,
+        -0.085301
+      ],
+      "peak_Nm": [
+        0.050423,
+        3.122034,
+        0.084073
+      ],
+      "hold_peak_Nm": [
+        4e-06,
+        3.122034,
+        0.084073
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.182,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1343,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3639,
+      "max_relative_deg": 1.7488,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.129073,
+        -0.08543
+      ],
+      "peak_Nm": [
+        0.050424,
+        3.128303,
+        0.0842
+      ],
+      "hold_peak_Nm": [
+        3e-06,
+        3.128303,
+        0.0842
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.178,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1344,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3624,
+      "max_relative_deg": 1.7488,
+      "hold_error_deg": 0.0728,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.131162,
+        -0.085473
+      ],
+      "peak_Nm": [
+        0.050424,
+        3.13,
+        0.084244
+      ],
+      "hold_peak_Nm": [
+        5e-06,
+        3.13,
+        0.084244
+      ],
+      "saturated_s": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.176,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1350,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.026,
+      "max_relative_mm": 0.3603,
+      "max_relative_deg": 1.7107,
+      "hold_error_deg": 2.5949,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.143699,
+        -0.08573
+      ],
+      "peak_Nm": [
+        0.050426,
+        3.13,
+        0.084552
+      ],
+      "hold_peak_Nm": [
+        2.3e-05,
+        3.13,
+        0.084552
+      ],
+      "saturated_s": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.042,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1400,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.021,
+      "max_relative_mm": 0.3709,
+      "max_relative_deg": 1.7468,
+      "hold_error_deg": 15.1858,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.248176,
+        -0.087876
+      ],
+      "peak_Nm": [
+        0.050442,
+        3.13,
+        0.126803
+      ],
+      "hold_peak_Nm": [
+        0.000664,
+        3.13,
+        0.08598
+      ],
+      "saturated_s": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "max_speed_deg_s": 24.566,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1340,
+      "dt_ms": 0.5,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3588,
+      "max_relative_deg": 1.7288,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.122804,
+        -0.085301
+      ],
+      "peak_Nm": [
+        0.110366,
+        3.122005,
+        0.169215
+      ],
+      "hold_peak_Nm": [
+        1e-05,
+        3.122005,
+        0.084093
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 3.691,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1343,
+      "dt_ms": 0.5,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3749,
+      "max_relative_deg": 1.7282,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.129073,
+        -0.08543
+      ],
+      "peak_Nm": [
+        0.292609,
+        3.128477,
+        0.223278
+      ],
+      "hold_peak_Nm": [
+        0.000728,
+        3.128476,
+        0.084496
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.425,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1344,
+      "dt_ms": 0.5,
+      "passed": false,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3663,
+      "max_relative_deg": 1.7283,
+      "hold_error_deg": 0.064,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.131162,
+        -0.085473
+      ],
+      "peak_Nm": [
+        0.222945,
+        3.13,
+        0.145401
+      ],
+      "hold_peak_Nm": [
+        0.000133,
+        3.13,
+        0.084263
+      ],
+      "saturated_s": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.104,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "y",
+      "mass_g": 1350,
+      "dt_ms": 0.5,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.026,
+      "max_relative_mm": 0.3724,
+      "max_relative_deg": 1.7249,
+      "hold_error_deg": 2.6283,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        3.143699,
+        -0.08573
+      ],
+      "peak_Nm": [
+        0.286407,
+        3.13,
+        0.135345
+      ],
+      "hold_peak_Nm": [
+        0.00066,
+        3.13,
+        0.084554
+      ],
+      "saturated_s": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.404,
+      "effective_arm_m": [
+        0.0,
+        0.213,
+        0.004375
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 38,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.3236,
+      "max_relative_deg": 1.5452,
+      "hold_error_deg": 0.0002,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        0.407038,
+        -0.118902
+      ],
+      "peak_Nm": [
+        0.040881,
+        0.407778,
+        0.122139
+      ],
+      "hold_peak_Nm": [
+        0.000873,
+        0.407648,
+        0.121566
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 0.516,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 250,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.1472,
+      "max_relative_deg": 1.4276,
+      "hold_error_deg": 0.0,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        0.876805,
+        -0.627217
+      ],
+      "peak_Nm": [
+        0.271449,
+        0.875052,
+        0.626512
+      ],
+      "hold_peak_Nm": [
+        8e-06,
+        0.875052,
+        0.626512
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 4.518,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 500,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.1188,
+      "max_relative_deg": 1.2956,
+      "hold_error_deg": 0.0001,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        1.430775,
+        -1.226645
+      ],
+      "peak_Nm": [
+        0.31593,
+        1.431457,
+        1.225754
+      ],
+      "hold_peak_Nm": [
+        2.3e-05,
+        1.431457,
+        1.225754
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 7.756,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 800,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.1044,
+      "max_relative_deg": 1.1813,
+      "hold_error_deg": 0.0002,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.09554,
+        -1.945958
+      ],
+      "peak_Nm": [
+        0.365359,
+        2.097441,
+        1.944943
+      ],
+      "hold_peak_Nm": [
+        5.1e-05,
+        2.097441,
+        1.944943
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 5.991,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 900,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.1001,
+      "max_relative_deg": 1.1879,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.317128,
+        -2.18573
+      ],
+      "peak_Nm": [
+        0.379918,
+        2.319508,
+        2.184692
+      ],
+      "hold_peak_Nm": [
+        6.7e-05,
+        2.319508,
+        2.184692
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 6.401,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 910,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.0983,
+      "max_relative_deg": 1.1884,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.339287,
+        -2.209707
+      ],
+      "peak_Nm": [
+        0.389376,
+        2.341633,
+        2.208684
+      ],
+      "hold_peak_Nm": [
+        0.000157,
+        2.341633,
+        2.208684
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 6.532,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 914,
+      "dt_ms": 1.0,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.0937,
+      "max_relative_deg": 1.1882,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.348151,
+        -2.219298
+      ],
+      "peak_Nm": [
+        0.385773,
+        2.350112,
+        2.218272
+      ],
+      "hold_peak_Nm": [
+        0.000162,
+        2.350112,
+        2.218272
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 6.259,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 915,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.0964,
+      "max_relative_deg": 1.1888,
+      "hold_error_deg": 0.0422,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.350367,
+        -2.221695
+      ],
+      "peak_Nm": [
+        0.379875,
+        2.352565,
+        2.22
+      ],
+      "hold_peak_Nm": [
+        0.000195,
+        2.352565,
+        2.22
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "max_speed_deg_s": 6.466,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 920,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.03,
+      "max_relative_mm": 0.0959,
+      "max_relative_deg": 1.1887,
+      "hold_error_deg": 2.8924,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.361446,
+        -2.233684
+      ],
+      "peak_Nm": [
+        0.372467,
+        2.36755,
+        2.22
+      ],
+      "hold_peak_Nm": [
+        0.001282,
+        2.36755,
+        2.22
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "max_speed_deg_s": 5.861,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 960,
+      "dt_ms": 1.0,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.115,
+      "max_relative_mm": 0.0908,
+      "max_relative_deg": 1.1898,
+      "hold_error_deg": 16.6606,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.450081,
+        -2.329592
+      ],
+      "peak_Nm": [
+        0.38927,
+        2.506804,
+        2.22
+      ],
+      "hold_peak_Nm": [
+        0.023886,
+        2.506804,
+        2.22
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "max_speed_deg_s": 24.716,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 910,
+      "dt_ms": 0.5,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.0979,
+      "max_relative_deg": 1.1881,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.339287,
+        -2.209707
+      ],
+      "peak_Nm": [
+        0.224608,
+        2.341392,
+        2.208693
+      ],
+      "hold_peak_Nm": [
+        0.000159,
+        2.341392,
+        2.208693
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 6.517,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 914,
+      "dt_ms": 0.5,
+      "passed": true,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.0976,
+      "max_relative_deg": 1.188,
+      "hold_error_deg": 0.0003,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.348151,
+        -2.219298
+      ],
+      "peak_Nm": [
+        0.300015,
+        2.349963,
+        2.218275
+      ],
+      "hold_peak_Nm": [
+        0.000159,
+        2.349963,
+        2.218275
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_speed_deg_s": 6.41,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": true,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 915,
+      "dt_ms": 0.5,
+      "passed": false,
+      "pose_ok": true,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.0,
+      "max_relative_mm": 0.0977,
+      "max_relative_deg": 1.188,
+      "hold_error_deg": 0.0459,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.350367,
+        -2.221695
+      ],
+      "peak_Nm": [
+        0.299631,
+        2.35182,
+        2.22
+      ],
+      "hold_peak_Nm": [
+        0.000208,
+        2.351794,
+        2.22
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "max_speed_deg_s": 6.436,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    },
+    {
+      "axis": "z",
+      "mass_g": 920,
+      "dt_ms": 0.5,
+      "passed": false,
+      "pose_ok": false,
+      "auxiliary_support": false,
+      "bench_contact": false,
+      "wrist_stop": false,
+      "stable_grasp": true,
+      "seated": true,
+      "other_contact": false,
+      "bilateral_pct": 100.0,
+      "support_pct": 100.03,
+      "max_relative_mm": 0.0976,
+      "max_relative_deg": 1.1883,
+      "hold_error_deg": 2.8937,
+      "empty_Nm": [
+        -0.0,
+        0.322834,
+        -0.027788
+      ],
+      "target_Nm": [
+        -0.0,
+        2.361446,
+        -2.233684
+      ],
+      "peak_Nm": [
+        0.303538,
+        2.367154,
+        2.22
+      ],
+      "hold_peak_Nm": [
+        0.001288,
+        2.367154,
+        2.22
+      ],
+      "saturated_s": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "max_speed_deg_s": 6.312,
+      "effective_arm_m": [
+        0.0,
+        0.22588,
+        0.244415
+      ],
+      "rated_target_ok": false,
+      "solver_warning": false
+    }
+  ]
+}

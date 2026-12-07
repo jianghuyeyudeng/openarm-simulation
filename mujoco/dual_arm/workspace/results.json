@@ -1,0 +1,267 @@
+{
+  "source_sha256": "47e41d506e5200052f9abe90f452e682f891f14ac6ec9435a70ffe95b2c8a25c",
+  "mujoco": "3.10.0",
+  "scrambles": 4,
+  "points_per_scramble": 131072,
+  "seed": 20261124,
+  "neighbors": 6,
+  "park_q_rad": [
+    0.0,
+    -0.2,
+    0.0,
+    0.15,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    -0.2
+  ],
+  "grip_width_m": 0.6243082643924911,
+  "handle_offset_m": [
+    -1.5543122344752192e-15,
+    0.3121541321962463,
+    -5.10702591327572e-15
+  ],
+  "tolerance_m": 0.0005,
+  "grids": {
+    "40": {
+      "locked": {
+        "centers": 9043,
+        "volume_l": 578.752,
+        "xyz_min_m": [
+          -0.52,
+          -0.2,
+          0.16
+        ],
+        "xyz_max_m": [
+          0.56,
+          0.68,
+          1.24
+        ],
+        "overlap_centers": 3062,
+        "overlap_l": 195.968,
+        "union_l": 961.6
+      },
+      "mobile": {
+        "centers": 9876,
+        "volume_l": 632.064,
+        "xyz_min_m": [
+          -0.52,
+          -0.2,
+          0.16
+        ],
+        "xyz_max_m": [
+          0.56,
+          0.68,
+          1.24
+        ],
+        "overlap_centers": 3923,
+        "overlap_l": 251.072,
+        "union_l": 1013.44
+      },
+      "cooperative": {
+        "centers": 350,
+        "volume_l": 22.4,
+        "xyz_min_m": [
+          0.12,
+          -0.12,
+          0.32
+        ],
+        "xyz_max_m": [
+          0.52,
+          0.12,
+          0.84
+        ]
+      },
+      "right_locked": {
+        "centers": 9044,
+        "volume_l": 578.816,
+        "xyz_min_m": [
+          -0.52,
+          -0.68,
+          0.16
+        ],
+        "xyz_max_m": [
+          0.56,
+          0.2,
+          1.24
+        ]
+      },
+      "right_mobile": {
+        "centers": 9882,
+        "volume_l": 632.448,
+        "xyz_min_m": [
+          -0.52,
+          -0.68,
+          0.16
+        ],
+        "xyz_max_m": [
+          0.56,
+          0.2,
+          1.24
+        ]
+      }
+    },
+    "30": {
+      "locked": {
+        "centers": 21467,
+        "volume_l": 579.609,
+        "xyz_min_m": [
+          -0.51,
+          -0.21,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.57,
+          0.69,
+          1.23
+        ],
+        "overlap_centers": 7317,
+        "overlap_l": 197.559,
+        "union_l": 962.145
+      },
+      "mobile": {
+        "centers": 23423,
+        "volume_l": 632.421,
+        "xyz_min_m": [
+          -0.51,
+          -0.21,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.57,
+          0.69,
+          1.23
+        ],
+        "overlap_centers": 9330,
+        "overlap_l": 251.91,
+        "union_l": 1012.959
+      },
+      "cooperative": {
+        "centers": 801,
+        "volume_l": 21.627,
+        "xyz_min_m": [
+          0.12,
+          -0.15,
+          0.3
+        ],
+        "xyz_max_m": [
+          0.54,
+          0.15,
+          0.84
+        ]
+      },
+      "right_locked": {
+        "centers": 21485,
+        "volume_l": 580.095,
+        "xyz_min_m": [
+          -0.51,
+          -0.69,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.57,
+          0.21,
+          1.23
+        ]
+      },
+      "right_mobile": {
+        "centers": 23424,
+        "volume_l": 632.448,
+        "xyz_min_m": [
+          -0.51,
+          -0.69,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.57,
+          0.21,
+          1.23
+        ]
+      }
+    },
+    "25": {
+      "locked": {
+        "centers": 37071,
+        "volume_l": 579.234,
+        "xyz_min_m": [
+          -0.525,
+          -0.225,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.575,
+          0.7,
+          1.25
+        ],
+        "overlap_centers": 12565,
+        "overlap_l": 196.328,
+        "union_l": 962.484
+      },
+      "mobile": {
+        "centers": 40466,
+        "volume_l": 632.281,
+        "xyz_min_m": [
+          -0.525,
+          -0.225,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.575,
+          0.7,
+          1.25
+        ],
+        "overlap_centers": 16072,
+        "overlap_l": 251.125,
+        "union_l": 1013.281
+      },
+      "cooperative": {
+        "centers": 1374,
+        "volume_l": 21.469,
+        "xyz_min_m": [
+          0.125,
+          -0.125,
+          0.3
+        ],
+        "xyz_max_m": [
+          0.525,
+          0.125,
+          0.85
+        ]
+      },
+      "right_locked": {
+        "centers": 37093,
+        "volume_l": 579.578,
+        "xyz_min_m": [
+          -0.525,
+          -0.7,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.575,
+          0.225,
+          1.25
+        ]
+      },
+      "right_mobile": {
+        "centers": 40456,
+        "volume_l": 632.125,
+        "xyz_min_m": [
+          -0.525,
+          -0.7,
+          0.15
+        ],
+        "xyz_max_m": [
+          0.575,
+          0.225,
+          1.25
+        ]
+      }
+    }
+  },
+  "seed_counts": {
+    "locked": 508180,
+    "mobile": 506868,
+    "cooperative": 45863
+  }
+}

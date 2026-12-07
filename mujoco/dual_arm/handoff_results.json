@@ -1,0 +1,4722 @@
+[
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 5.0,
+    "passed": false,
+    "failures": {
+      "工件发生非预期接触": "右手夹紧",
+      "交接时四指未同时接触": "右手夹紧",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 60.43,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 59.7,
+      "右手独持": 57.03
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.049,
+      "右手独持": 0.049
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 6.474,
+    "orientation_error_deg": 2.45,
+    "peak_wrist_Nm": [
+      [
+        0.55399,
+        0.32998,
+        0.05719
+      ],
+      [
+        0.64054,
+        0.30599,
+        0.10698
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        9.23,
+        36.65,
+        6.03
+      ],
+      [
+        15.5,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 10.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 59.24,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 58.29,
+      "右手独持": 53.95
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.0981,
+      "右手独持": 0.0981
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.9,
+    "placement_error_mm": 2.82,
+    "orientation_error_deg": 1.51,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37267,
+        0.07995
+      ],
+      [
+        0.17541,
+        0.38493,
+        0.1019
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        3.57,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 15.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.66,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 57.39,
+      "右手独持": 53.8
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1471,
+      "右手独持": 0.1471
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.662,
+    "orientation_error_deg": 1.34,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.3821,
+        0.10303
+      ],
+      [
+        0.42341,
+        0.45415,
+        0.17179
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.01,
+        36.65,
+        6.03
+      ],
+      [
+        10.23,
+        32.94,
+        4.67
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 20.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.27,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.14,
+      "右手独持": 53.48
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1962,
+      "右手独持": 0.1962
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.38,
+    "orientation_error_deg": 1.13,
+    "peak_wrist_Nm": [
+      [
+        0.18,
+        0.38371,
+        0.12349
+      ],
+      [
+        0.33947,
+        0.62185,
+        0.318
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.15,
+        36.65,
+        6.03
+      ],
+      [
+        8.35,
+        32.94,
+        7.88
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 25.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 57.94,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.95,
+      "右手独持": 52.97
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2453,
+      "右手独持": 0.2453
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 3.039,
+    "orientation_error_deg": 1.67,
+    "peak_wrist_Nm": [
+      [
+        0.23097,
+        0.3836,
+        0.13623
+      ],
+      [
+        0.3577,
+        0.71737,
+        0.36018
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.27,
+        36.65,
+        6.03
+      ],
+      [
+        8.83,
+        32.94,
+        7.65
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 26.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 57.92,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.92,
+      "右手独持": 52.96
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2551,
+      "右手独持": 0.2551
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 3.083,
+    "orientation_error_deg": 1.61,
+    "peak_wrist_Nm": [
+      [
+        0.24459,
+        0.38377,
+        0.13994
+      ],
+      [
+        0.36608,
+        0.73152,
+        0.37205
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.5,
+        36.65,
+        6.03
+      ],
+      [
+        9.03,
+        32.94,
+        7.86
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 27.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.31,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.89,
+      "右手独持": 52.94
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2649,
+      "右手独持": 0.2649
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 3.228,
+    "orientation_error_deg": 1.59,
+    "peak_wrist_Nm": [
+      [
+        0.23274,
+        0.38432,
+        0.14146
+      ],
+      [
+        0.3744,
+        0.74837,
+        0.38606
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.4,
+        36.65,
+        6.03
+      ],
+      [
+        9.24,
+        32.94,
+        8.16
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 28.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 57.53,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.86,
+      "右手独持": 52.94
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2749,
+      "右手独持": 0.2747
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 3.246,
+    "orientation_error_deg": 1.64,
+    "peak_wrist_Nm": [
+      [
+        0.2647,
+        0.38415,
+        0.14511
+      ],
+      [
+        0.38468,
+        0.77367,
+        0.40441
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.7,
+        36.65,
+        6.03
+      ],
+      [
+        9.55,
+        32.94,
+        8.91
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 29.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 57.34,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.83,
+      "右手独持": 52.97
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2846,
+      "右手独持": 0.2845
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 3.263,
+    "orientation_error_deg": 1.68,
+    "peak_wrist_Nm": [
+      [
+        0.26186,
+        0.38345,
+        0.14567
+      ],
+      [
+        0.39562,
+        0.80183,
+        0.42101
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.72,
+        36.65,
+        6.03
+      ],
+      [
+        9.8,
+        32.94,
+        9.79
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 30.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 57.05,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.8,
+      "右手独持": 53.04
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2946,
+      "右手独持": 0.2943
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 1.747,
+    "orientation_error_deg": 1.54,
+    "peak_wrist_Nm": [
+      [
+        0.24438,
+        0.38412,
+        0.14385
+      ],
+      [
+        0.43143,
+        0.47579,
+        0.18299
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.53,
+        36.65,
+        6.03
+      ],
+      [
+        10.12,
+        32.94,
+        4.72
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 31.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 56.77,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.77,
+      "右手独持": 53.13
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3046,
+      "右手独持": 0.3041
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 0.763,
+    "orientation_error_deg": 0.29,
+    "peak_wrist_Nm": [
+      [
+        0.28177,
+        0.38466,
+        0.14758
+      ],
+      [
+        0.41548,
+        0.43316,
+        0.17103
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.01,
+        36.65,
+        6.03
+      ],
+      [
+        10.1,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 32.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 56.48,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.74,
+      "右手独持": 53.2
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3146,
+      "右手独持": 0.3139
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 4.874,
+    "orientation_error_deg": 2.57,
+    "peak_wrist_Nm": [
+      [
+        0.24962,
+        0.38216,
+        0.14935
+      ],
+      [
+        0.38507,
+        0.44157,
+        0.17731
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.69,
+        36.65,
+        6.03
+      ],
+      [
+        6.72,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 33.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 56.17,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.72,
+      "右手独持": 53.22
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3237,
+      "右手独持": 0.3237
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 4.992,
+    "orientation_error_deg": 2.58,
+    "peak_wrist_Nm": [
+      [
+        0.28827,
+        0.38163,
+        0.16063
+      ],
+      [
+        0.39428,
+        0.44325,
+        0.17725
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.66,
+        36.65,
+        6.03
+      ],
+      [
+        6.86,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 34.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.1,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.68,
+      "右手独持": 53.19
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3335,
+      "右手独持": 0.3335
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.038,
+    "orientation_error_deg": 2.56,
+    "peak_wrist_Nm": [
+      [
+        0.25147,
+        0.38178,
+        0.15147
+      ],
+      [
+        0.39071,
+        0.44534,
+        0.18035
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.76,
+        36.65,
+        6.03
+      ],
+      [
+        6.83,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 35.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.08,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.66,
+      "右手独持": 53.18
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3433,
+      "右手独持": 0.3433
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.041,
+    "orientation_error_deg": 2.55,
+    "peak_wrist_Nm": [
+      [
+        0.30804,
+        0.38059,
+        0.15407
+      ],
+      [
+        0.39182,
+        0.45022,
+        0.18002
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.79,
+        36.65,
+        6.03
+      ],
+      [
+        6.85,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 36.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.06,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.64,
+      "右手独持": 53.16
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3531,
+      "右手独持": 0.3532
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.085,
+    "orientation_error_deg": 2.54,
+    "peak_wrist_Nm": [
+      [
+        0.2708,
+        0.38091,
+        0.15395
+      ],
+      [
+        0.38515,
+        0.44829,
+        0.17907
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.98,
+        36.65,
+        6.03
+      ],
+      [
+        6.67,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 37.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.02,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.57,
+      "右手独持": 53.18
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3629,
+      "右手独持": 0.363
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.147,
+    "orientation_error_deg": 2.35,
+    "peak_wrist_Nm": [
+      [
+        0.27793,
+        0.37063,
+        0.17374
+      ],
+      [
+        0.41119,
+        0.47212,
+        0.21674
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.76,
+        36.65,
+        6.03
+      ],
+      [
+        7.57,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 38.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.59,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.45,
+      "右手独持": 37.73
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3727,
+      "右手独持": -0.1023
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.566,
+    "orientation_error_deg": 1.84,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.35329,
+        0.0726
+      ],
+      [
+        0.18071,
+        0.4022,
+        0.06856
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        4.33,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 39.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.54,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.34,
+      "右手独持": 37.71
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3825,
+      "右手独持": -0.099
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.441,
+    "orientation_error_deg": 0.39,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.3682,
+        0.07389
+      ],
+      [
+        0.2008,
+        0.5116,
+        0.18651
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        4.81,
+        32.94,
+        4.78
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 40.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.46,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.21,
+      "右手独持": 37.71
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3924,
+      "右手独持": -0.0957
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 7.328,
+    "orientation_error_deg": 2.16,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.36949,
+        0.07652
+      ],
+      [
+        0.13365,
+        0.35684,
+        0.05809
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.36,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 41.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.39,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.18,
+      "右手独持": 38.14
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4022,
+      "右手独持": -0.0971
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.837,
+    "orientation_error_deg": 0.12,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37283,
+        0.07985
+      ],
+      [
+        0.14012,
+        0.35994,
+        0.06059
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.43,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 42.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.3,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.15,
+      "右手独持": 38.14
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.412,
+      "右手独持": -0.096
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.864,
+    "orientation_error_deg": 0.08,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37418,
+        0.08181
+      ],
+      [
+        0.13172,
+        0.36205,
+        0.0613
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.28,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 43.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.24,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.13,
+      "右手独持": 38.12
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4218,
+      "右手独持": -0.094
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.811,
+    "orientation_error_deg": 0.08,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37558,
+        0.08307
+      ],
+      [
+        0.13113,
+        0.36484,
+        0.06205
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 44.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.17,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.11,
+      "右手独持": 38.11
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4315,
+      "右手独持": -0.0926
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.787,
+    "orientation_error_deg": 0.07,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.3777,
+        0.08477
+      ],
+      [
+        0.13067,
+        0.36788,
+        0.06309
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 45.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.15,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.09,
+      "右手独持": 38.09
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4415,
+      "右手独持": -0.0899
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.786,
+    "orientation_error_deg": 0.04,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37987,
+        0.08596
+      ],
+      [
+        0.13168,
+        0.36885,
+        0.06359
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 46.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.14,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.07,
+      "右手独持": 38.06
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4512,
+      "右手独持": -0.0851
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.574,
+    "orientation_error_deg": 0.15,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.38167,
+        0.08704
+      ],
+      [
+        0.13245,
+        0.37258,
+        0.0642
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 47.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.13,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.07,
+      "右手独持": 38.03
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.461,
+      "右手独持": -0.081
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.241,
+    "orientation_error_deg": 0.34,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.38256,
+        0.0951
+      ],
+      [
+        0.13185,
+        0.37359,
+        0.06488
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.14,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 48.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.13,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.07,
+      "右手独持": 37.7
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4708,
+      "右手独持": -0.071
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 6.754,
+    "orientation_error_deg": 2.14,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.38413,
+        0.08728
+      ],
+      [
+        0.13446,
+        0.37376,
+        0.06355
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.27,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 49.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.13,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.06,
+      "右手独持": 37.67
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4806,
+      "右手独持": -0.0688
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 6.58,
+    "orientation_error_deg": 2.2,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.38696,
+        0.09488
+      ],
+      [
+        0.13866,
+        0.37582,
+        0.0644
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.32,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 50.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 55.12,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.05,
+      "右手独持": 37.67
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4904,
+      "右手独持": -0.068
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 6.433,
+    "orientation_error_deg": 2.27,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.38825,
+        0.08748
+      ],
+      [
+        0.14066,
+        0.37738,
+        0.06875
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.32,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 55.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 55.1,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.03,
+      "右手独持": 37.85
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.5395,
+      "右手独持": -0.0552
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 4.51,
+    "orientation_error_deg": 1.91,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.3966,
+        0.09094
+      ],
+      [
+        0.16531,
+        0.39335,
+        0.07777
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 60.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 55.07,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.01,
+      "右手独持": 37.72
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.5885,
+      "右手独持": 0.0245
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 3.835,
+    "orientation_error_deg": 2.32,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.40472,
+        0.09652
+      ],
+      [
+        0.19351,
+        0.40067,
+        0.08716
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 75.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 54.93,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 54.8,
+      "右手独持": 37.63
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.7357,
+      "右手独持": -0.0623
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.98,
+    "placement_error_mm": 1.501,
+    "orientation_error_deg": 2.63,
+    "peak_wrist_Nm": [
+      [
+        0.17719,
+        0.43208,
+        0.11048
+      ],
+      [
+        0.26208,
+        0.43262,
+        0.09994
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.45,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 100.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 52.48,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 51.34,
+      "右手独持": 34.4
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.9809,
+      "右手独持": -0.0322
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.94,
+    "placement_error_mm": 1.864,
+    "orientation_error_deg": 2.66,
+    "peak_wrist_Nm": [
+      [
+        0.16597,
+        0.52028,
+        0.13138
+      ],
+      [
+        0.2459,
+        0.44433,
+        0.12582
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.66,
+        36.65,
+        6.03
+      ],
+      [
+        3.81,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 150.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成左手独持": "左手独持",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 49.4,
+    "solo_s": {
+      "左手独持": 0.0,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 49.29,
+      "右手独持": 33.36
+    },
+    "mean_solo_support_N": {
+      "左手独持": 1.4714,
+      "右手独持": 0.0294
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 0.581,
+    "orientation_error_deg": 2.37,
+    "peak_wrist_Nm": [
+      [
+        0.22684,
+        0.61382,
+        0.15983
+      ],
+      [
+        0.4063,
+        0.4735,
+        0.18049
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.35,
+        36.65,
+        6.03
+      ],
+      [
+        9.65,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 200.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成左手独持": "左手独持",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 48.24,
+    "solo_s": {
+      "左手独持": 0.0,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 48.1,
+      "右手独持": 32.52
+    },
+    "mean_solo_support_N": {
+      "左手独持": 1.9618,
+      "右手独持": 0.167
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 2.903,
+    "orientation_error_deg": 3.5,
+    "peak_wrist_Nm": [
+      [
+        0.28795,
+        0.72031,
+        0.19282
+      ],
+      [
+        0.57296,
+        0.5791,
+        0.19658
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.56,
+        36.65,
+        6.03
+      ],
+      [
+        10.28,
+        32.94,
+        6.83
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 300.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成左手独持": "左手独持",
+      "未完成右手独持": "右手独持",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 45.7,
+    "solo_s": {
+      "左手独持": 0.0,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 45.42,
+      "右手独持": 31.68
+    },
+    "mean_solo_support_N": {
+      "左手独持": 2.9428,
+      "右手独持": 0.549
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 93.58,
+    "placement_error_mm": 29.707,
+    "orientation_error_deg": 20.71,
+    "peak_wrist_Nm": [
+      [
+        0.38901,
+        0.96461,
+        0.27584
+      ],
+      [
+        0.73097,
+        0.53245,
+        0.29682
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        6.47,
+        36.65,
+        6.03
+      ],
+      [
+        15.23,
+        35.15,
+        6.25
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 500.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成左手独持": "左手独持",
+      "交接时四指未同时接触": "右手夹紧",
+      "工件发生非预期接触": "右手独持",
+      "未完成右手独持": "右手独持",
+      "未在台面释放": "右手撤离",
+      "未完成起落": "右手撤离",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 40.9,
+    "solo_s": {
+      "左手独持": 0.0,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 40.12,
+      "右手独持": -379.25
+    },
+    "mean_solo_support_N": {
+      "左手独持": 4.9049,
+      "右手独持": 0.0
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.5023
+    ],
+    "airborne_bilateral_pct": 29.15,
+    "placement_error_mm": 462.462,
+    "orientation_error_deg": 180.0,
+    "peak_wrist_Nm": [
+      [
+        0.88619,
+        1.73719,
+        0.81578
+      ],
+      [
+        1.08397,
+        0.44175,
+        0.19531
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        11.02,
+        36.65,
+        14.49
+      ],
+      [
+        11.45,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 1000.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手抬起",
+      "未完成左手独持": "左手独持",
+      "交接时四指未同时接触": "右手夹紧",
+      "工件发生非预期接触": "右手独持",
+      "未完成右手独持": "右手独持",
+      "未在台面释放": "右手撤离",
+      "未完成起落": "右手撤离",
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 33.62,
+    "solo_s": {
+      "左手独持": 0.0,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 27.9,
+      "右手独持": -380.76
+    },
+    "mean_solo_support_N": {
+      "左手独持": 9.8105,
+      "右手独持": 0.0
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.0301
+    ],
+    "airborne_bilateral_pct": 41.36,
+    "placement_error_mm": 535.187,
+    "orientation_error_deg": 158.98,
+    "peak_wrist_Nm": [
+      [
+        2.08392,
+        2.89508,
+        1.66298
+      ],
+      [
+        0.03463,
+        0.28801,
+        0.03413
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        19.65,
+        36.65,
+        26.95
+      ],
+      [
+        1.99,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 20.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.14,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.21,
+      "右手独持": 53.61
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1962,
+      "右手独持": 0.1962
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 2.732,
+    "orientation_error_deg": 1.3,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37748,
+        0.11099
+      ],
+      [
+        0.25068,
+        0.60117,
+        0.33273
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.98,
+        36.65,
+        6.03
+      ],
+      [
+        5.3,
+        32.94,
+        8.14
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 20.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.45,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.85,
+      "右手独持": 53.2
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1959,
+      "右手独持": 0.1962
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.735,
+    "orientation_error_deg": 1.41,
+    "peak_wrist_Nm": [
+      [
+        0.25071,
+        0.38581,
+        0.13702
+      ],
+      [
+        0.33882,
+        0.69101,
+        0.32914
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.16,
+        36.65,
+        6.03
+      ],
+      [
+        8.01,
+        32.94,
+        8.22
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 25.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 57.8,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.05,
+      "右手独持": 53.21
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2453,
+      "右手独持": 0.2452
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.573,
+    "orientation_error_deg": 1.28,
+    "peak_wrist_Nm": [
+      [
+        0.19114,
+        0.37966,
+        0.12505
+      ],
+      [
+        0.36652,
+        0.6729,
+        0.35075
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.8,
+        36.65,
+        6.03
+      ],
+      [
+        9.01,
+        32.94,
+        7.48
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 25.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 58.13,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.84,
+      "右手独持": 53.36
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2453,
+      "右手独持": 0.2453
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.084,
+    "orientation_error_deg": 2.66,
+    "peak_wrist_Nm": [
+      [
+        0.28586,
+        0.38487,
+        0.14985
+      ],
+      [
+        0.37829,
+        0.43783,
+        0.17323
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.79,
+        36.65,
+        6.03
+      ],
+      [
+        6.53,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 30.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.63,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.9,
+      "右手独持": 52.92
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2948,
+      "右手独持": 0.2943
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.662,
+    "orientation_error_deg": 1.37,
+    "peak_wrist_Nm": [
+      [
+        0.19132,
+        0.38225,
+        0.13379
+      ],
+      [
+        0.33712,
+        0.68797,
+        0.34857
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.73,
+        36.65,
+        6.03
+      ],
+      [
+        6.9,
+        32.94,
+        8.46
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 30.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 57.31,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.69,
+      "右手独持": 53.29
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2946,
+      "右手独持": 0.2943
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.34,
+    "orientation_error_deg": 2.38,
+    "peak_wrist_Nm": [
+      [
+        0.33702,
+        0.38354,
+        0.17008
+      ],
+      [
+        0.4084,
+        0.45892,
+        0.19195
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.76,
+        36.65,
+        6.03
+      ],
+      [
+        7.27,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 32.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 56.24,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.85,
+      "右手独持": 52.9
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3139,
+      "右手独持": 0.3139
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.978,
+    "orientation_error_deg": 1.72,
+    "peak_wrist_Nm": [
+      [
+        0.18796,
+        0.38194,
+        0.13596
+      ],
+      [
+        0.33527,
+        0.70584,
+        0.35458
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.77,
+        36.65,
+        6.03
+      ],
+      [
+        7.55,
+        32.94,
+        8.29
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 32.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.8,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.63,
+      "右手独持": 53.24
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3144,
+      "右手独持": 0.3139
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.321,
+    "orientation_error_deg": 2.36,
+    "peak_wrist_Nm": [
+      [
+        0.33159,
+        0.37628,
+        0.17364
+      ],
+      [
+        0.39807,
+        0.46152,
+        0.19664
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.69,
+        36.65,
+        6.03
+      ],
+      [
+        7.21,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 33.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手搬运",
+      "工件发生非预期接触": "右手搬运"
+    },
+    "peak_height_mm": 57.07,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.82,
+      "右手独持": 52.89
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3237,
+      "右手独持": 0.3237
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.605,
+    "orientation_error_deg": 1.29,
+    "peak_wrist_Nm": [
+      [
+        0.21694,
+        0.38254,
+        0.13889
+      ],
+      [
+        0.42279,
+        0.81428,
+        0.48515
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.29,
+        36.65,
+        6.03
+      ],
+      [
+        12.27,
+        32.94,
+        11.3
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 33.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.45,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.6,
+      "右手独持": 53.22
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3247,
+      "右手独持": 0.3237
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.322,
+    "orientation_error_deg": 2.29,
+    "peak_wrist_Nm": [
+      [
+        0.35458,
+        0.38183,
+        0.17326
+      ],
+      [
+        0.42639,
+        0.46012,
+        0.20193
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.88,
+        36.65,
+        6.03
+      ],
+      [
+        7.49,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 34.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手搬运",
+      "工件发生非预期接触": "右手搬运"
+    },
+    "peak_height_mm": 56.4,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.79,
+      "右手独持": 52.88
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3335,
+      "右手独持": 0.3335
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.359,
+    "orientation_error_deg": 1.12,
+    "peak_wrist_Nm": [
+      [
+        0.18426,
+        0.38288,
+        0.13722
+      ],
+      [
+        0.42743,
+        0.82258,
+        0.49281
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.65,
+        36.65,
+        6.03
+      ],
+      [
+        12.19,
+        32.94,
+        11.39
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 34.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.05,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.57,
+      "右手独持": 53.2
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3335,
+      "右手独持": 0.3335
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.315,
+    "orientation_error_deg": 2.27,
+    "peak_wrist_Nm": [
+      [
+        0.33915,
+        0.37814,
+        0.1738
+      ],
+      [
+        0.40942,
+        0.4668,
+        0.19975
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.71,
+        36.65,
+        6.03
+      ],
+      [
+        7.17,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 35.0,
+    "passed": false,
+    "failures": {
+      "工件发生非预期接触": "右手搬运"
+    },
+    "peak_height_mm": 56.92,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.76,
+      "右手独持": 52.89
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3433,
+      "右手独持": 0.3433
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.423,
+    "orientation_error_deg": 1.11,
+    "peak_wrist_Nm": [
+      [
+        0.22044,
+        0.38242,
+        0.14043
+      ],
+      [
+        0.45034,
+        0.88179,
+        0.517
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.41,
+        36.65,
+        6.03
+      ],
+      [
+        12.39,
+        32.94,
+        11.76
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 35.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 56.03,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.55,
+      "右手独持": 53.17
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3433,
+      "右手独持": 0.3434
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.311,
+    "orientation_error_deg": 2.24,
+    "peak_wrist_Nm": [
+      [
+        0.33884,
+        0.37767,
+        0.17451
+      ],
+      [
+        0.41038,
+        0.47112,
+        0.20339
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.66,
+        36.65,
+        6.03
+      ],
+      [
+        7.2,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 10.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 59.26,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 59.07,
+      "右手独持": 56.93
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.0981,
+      "右手独持": 0.0981
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 0.287,
+    "orientation_error_deg": 0.15,
+    "peak_wrist_Nm": [
+      [
+        0.25166,
+        0.32998,
+        0.09109
+      ],
+      [
+        0.50433,
+        0.30958,
+        0.16125
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        7.07,
+        36.65,
+        6.03
+      ],
+      [
+        10.89,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 25.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.79,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 58.57,
+      "右手独持": 56.31
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2452,
+      "右手独持": 0.2453
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.92,
+    "placement_error_mm": 0.691,
+    "orientation_error_deg": 0.16,
+    "peak_wrist_Nm": [
+      [
+        0.19663,
+        0.36352,
+        0.05288
+      ],
+      [
+        0.34675,
+        0.40635,
+        0.19391
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.42,
+        36.65,
+        6.03
+      ],
+      [
+        2.8,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 35.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手撤离"
+    },
+    "peak_height_mm": 58.51,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 58.25,
+      "右手独持": 55.4
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3433,
+      "右手独持": 0.3434
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.92,
+    "placement_error_mm": 0.445,
+    "orientation_error_deg": 0.17,
+    "peak_wrist_Nm": [
+      [
+        0.43626,
+        0.36333,
+        0.16581
+      ],
+      [
+        0.60433,
+        0.49789,
+        0.24749
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        7.57,
+        36.65,
+        6.03
+      ],
+      [
+        10.34,
+        32.94,
+        4.58
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 40.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手松开",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 58.26,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 57.9,
+      "右手独持": 35.47
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3924,
+      "右手独持": 0.0983
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 1.931,
+    "orientation_error_deg": 1.9,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37132,
+        0.06375
+      ],
+      [
+        0.125,
+        0.34261,
+        0.08475
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.05,
+        36.65,
+        6.03
+      ],
+      [
+        2.16,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 45.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手松开",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 58.01,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 57.58,
+      "右手独持": 35.3
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4414,
+      "右手独持": 0.122
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 2.047,
+    "orientation_error_deg": 1.79,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.3893,
+        0.06737
+      ],
+      [
+        0.14021,
+        0.37322,
+        0.13788
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.33,
+        36.65,
+        6.03
+      ],
+      [
+        2.16,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 50.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手松开",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 57.83,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 57.39,
+      "右手独持": 35.19
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.4904,
+      "右手独持": 0.1061
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 2.002,
+    "orientation_error_deg": 1.7,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.40182,
+        0.071
+      ],
+      [
+        0.15132,
+        0.3572,
+        0.08829
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.41,
+        36.65,
+        6.03
+      ],
+      [
+        2.2,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 60.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手松开",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 57.34,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.8,
+      "右手独持": 34.86
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.5885,
+      "右手独持": 0.1175
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.98,
+    "placement_error_mm": 2.214,
+    "orientation_error_deg": 1.29,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.43038,
+        0.07824
+      ],
+      [
+        0.16512,
+        0.38574,
+        0.12494
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.3,
+        36.65,
+        6.03
+      ],
+      [
+        3.29,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 75.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手松开",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 56.3,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.38,
+      "右手独持": 34.56
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.7357,
+      "右手独持": 0.1574
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.94,
+    "placement_error_mm": 3.121,
+    "orientation_error_deg": 2.05,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.46775,
+        0.08909
+      ],
+      [
+        0.35486,
+        0.40483,
+        0.12658
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        8.38,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": true,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 100.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "左手松开",
+      "未完成右手独持": "右手独持"
+    },
+    "peak_height_mm": 54.38,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.0
+    },
+    "min_solo_height_mm": {
+      "左手独持": 53.38,
+      "右手独持": 34.19
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.9814,
+      "右手独持": 0.1391
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.92,
+    "placement_error_mm": 2.931,
+    "orientation_error_deg": 2.03,
+    "peak_wrist_Nm": [
+      [
+        0.17592,
+        0.51568,
+        0.1077
+      ],
+      [
+        0.36307,
+        0.40414,
+        0.13725
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.55,
+        36.65,
+        6.03
+      ],
+      [
+        8.41,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 10.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 59.15,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 58.19,
+      "右手独持": 53.84
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.0981,
+      "右手独持": 0.0981
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.9,
+    "placement_error_mm": 3.146,
+    "orientation_error_deg": 1.75,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.36968,
+        0.08241
+      ],
+      [
+        0.15524,
+        0.39975,
+        0.12519
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        4.59,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 10.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 59.46,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 58.49,
+      "右手独持": 56.88
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.0981,
+      "右手独持": 0.0981
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.92,
+    "placement_error_mm": 5.126,
+    "orientation_error_deg": 1.85,
+    "peak_wrist_Nm": [
+      [
+        0.1546,
+        0.37403,
+        0.08226
+      ],
+      [
+        0.20537,
+        0.311,
+        0.06701
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        2.34,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 15.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.5,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.95,
+      "右手独持": 53.79
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1471,
+      "右手独持": 0.1471
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.9,
+    "placement_error_mm": 3.381,
+    "orientation_error_deg": 1.93,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37515,
+        0.07722
+      ],
+      [
+        0.18686,
+        0.36244,
+        0.10617
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        4.16,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 15.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.84,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 57.64,
+      "右手独持": 53.81
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1471,
+      "右手独持": 0.1471
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.522,
+    "orientation_error_deg": 1.23,
+    "peak_wrist_Nm": [
+      [
+        0.20923,
+        0.38698,
+        0.11974
+      ],
+      [
+        0.32408,
+        0.55802,
+        0.25353
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.34,
+        36.65,
+        6.03
+      ],
+      [
+        7.98,
+        32.94,
+        6.55
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 18.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.25,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.28,
+      "右手独持": 53.74
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1766,
+      "右手独持": 0.1766
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 4.55,
+    "orientation_error_deg": 2.17,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37644,
+        0.09975
+      ],
+      [
+        0.23636,
+        0.55128,
+        0.30628
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        1.96,
+        36.65,
+        6.03
+      ],
+      [
+        5.13,
+        32.94,
+        7.93
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 18.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下",
+      "工件发生非预期接触": "右手放下"
+    },
+    "peak_height_mm": 58.41,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.93,
+      "右手独持": 53.77
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1765,
+      "右手独持": 0.1766
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 2.028,
+    "orientation_error_deg": 0.85,
+    "peak_wrist_Nm": [
+      [
+        0.15952,
+        0.38318,
+        0.11727
+      ],
+      [
+        0.34884,
+        0.59081,
+        0.29083
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.07,
+        36.65,
+        6.03
+      ],
+      [
+        8.44,
+        32.94,
+        7.52
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 18.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.58,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 57.19,
+      "右手独持": 53.36
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.1766,
+      "右手独持": 0.1766
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.92,
+    "placement_error_mm": 3.252,
+    "orientation_error_deg": 2.08,
+    "peak_wrist_Nm": [
+      [
+        0.22826,
+        0.38585,
+        0.12974
+      ],
+      [
+        0.31373,
+        0.39447,
+        0.1408
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.73,
+        36.65,
+        6.03
+      ],
+      [
+        5.06,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 21.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.08,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.18,
+      "右手独持": 53.51
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2061,
+      "右手独持": 0.206
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.568,
+    "orientation_error_deg": 1.27,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37812,
+        0.11257
+      ],
+      [
+        0.43448,
+        0.6029,
+        0.24119
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.04,
+        36.65,
+        6.03
+      ],
+      [
+        10.6,
+        32.94,
+        5.27
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 21.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.21,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.08,
+      "右手独持": 53.23
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2061,
+      "右手独持": 0.206
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.522,
+    "orientation_error_deg": 1.23,
+    "peak_wrist_Nm": [
+      [
+        0.20244,
+        0.38387,
+        0.1266
+      ],
+      [
+        0.32337,
+        0.63594,
+        0.27271
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.71,
+        36.65,
+        6.03
+      ],
+      [
+        7.81,
+        32.94,
+        6.29
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 21.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.38,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.34,
+      "右手独持": 53.15
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2058,
+      "右手独持": 0.206
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 3.153,
+    "orientation_error_deg": 1.86,
+    "peak_wrist_Nm": [
+      [
+        0.25337,
+        0.38578,
+        0.13931
+      ],
+      [
+        0.34194,
+        0.71371,
+        0.34867
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.19,
+        36.65,
+        6.03
+      ],
+      [
+        8.16,
+        32.94,
+        8.62
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 22.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.02,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.14,
+      "右手独持": 53.51
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2159,
+      "右手独持": 0.2158
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.429,
+    "orientation_error_deg": 1.16,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37827,
+        0.11467
+      ],
+      [
+        0.43159,
+        0.62113,
+        0.25295
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.21,
+        36.65,
+        6.03
+      ],
+      [
+        10.48,
+        32.94,
+        5.32
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 22.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.16,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.04,
+      "右手独持": 53.1
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2159,
+      "右手独持": 0.2159
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 2.515,
+    "orientation_error_deg": 1.23,
+    "peak_wrist_Nm": [
+      [
+        0.22441,
+        0.38445,
+        0.12976
+      ],
+      [
+        0.34793,
+        0.65409,
+        0.28855
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.08,
+        36.65,
+        6.03
+      ],
+      [
+        8.07,
+        32.94,
+        6.71
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 22.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.33,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.95,
+      "右手独持": 53.11
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2158,
+      "右手独持": 0.2158
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 3.143,
+    "orientation_error_deg": 1.92,
+    "peak_wrist_Nm": [
+      [
+        0.26789,
+        0.38594,
+        0.14313
+      ],
+      [
+        0.35899,
+        0.73338,
+        0.36524
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.42,
+        36.65,
+        6.03
+      ],
+      [
+        8.4,
+        32.94,
+        8.97
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 23.0,
+    "passed": false,
+    "failures": {
+      "空中支撑中断": "右手放下"
+    },
+    "peak_height_mm": 58.39,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.11,
+      "右手独持": 53.5
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2257,
+      "右手独持": 0.2256
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.687,
+    "orientation_error_deg": 1.38,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37866,
+        0.11792
+      ],
+      [
+        0.37013,
+        0.63584,
+        0.31693
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.12,
+        36.65,
+        6.03
+      ],
+      [
+        9.08,
+        32.94,
+        7.56
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 23.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.09,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.01,
+      "右手独持": 53.08
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2257,
+      "右手独持": 0.2256
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 2.576,
+    "orientation_error_deg": 1.28,
+    "peak_wrist_Nm": [
+      [
+        0.21747,
+        0.38361,
+        0.13279
+      ],
+      [
+        0.3401,
+        0.67005,
+        0.30327
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.07,
+        36.65,
+        6.03
+      ],
+      [
+        8.26,
+        32.94,
+        6.92
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 23.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.26,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.9,
+      "右手独持": 53.15
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2257,
+      "右手独持": 0.2256
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.92,
+    "placement_error_mm": 2.151,
+    "orientation_error_deg": 1.51,
+    "peak_wrist_Nm": [
+      [
+        0.28473,
+        0.38617,
+        0.14343
+      ],
+      [
+        0.37466,
+        0.42299,
+        0.16338
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.65,
+        36.65,
+        6.03
+      ],
+      [
+        6.27,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 24.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 57.87,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.08,
+      "右手独持": 53.41
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2355,
+      "右手独持": 0.2354
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.609,
+    "orientation_error_deg": 1.32,
+    "peak_wrist_Nm": [
+      [
+        0.15455,
+        0.37908,
+        0.12178
+      ],
+      [
+        0.36571,
+        0.65915,
+        0.33953
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.31,
+        36.65,
+        6.03
+      ],
+      [
+        8.99,
+        32.94,
+        7.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 0.0,
+    "mass_g": 24.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.03,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.98,
+      "右手独持": 53.01
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2355,
+      "右手独持": 0.2354
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.85,
+    "placement_error_mm": 2.725,
+    "orientation_error_deg": 1.39,
+    "peak_wrist_Nm": [
+      [
+        0.20955,
+        0.38378,
+        0.13341
+      ],
+      [
+        0.35432,
+        0.70026,
+        0.33951
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.76,
+        36.65,
+        6.03
+      ],
+      [
+        8.76,
+        32.94,
+        7.38
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 24.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.19,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.87,
+      "右手独持": 53.24
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2355,
+      "右手独持": 0.2354
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 1.176,
+    "orientation_error_deg": 0.46,
+    "peak_wrist_Nm": [
+      [
+        0.2855,
+        0.3852,
+        0.14803
+      ],
+      [
+        0.37736,
+        0.43527,
+        0.17136
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        3.76,
+        36.65,
+        6.03
+      ],
+      [
+        8.46,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 26.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.31,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 56.02,
+      "右手独持": 53.14
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2552,
+      "右手独持": 0.2551
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 2.537,
+    "orientation_error_deg": 1.25,
+    "peak_wrist_Nm": [
+      [
+        0.17773,
+        0.37954,
+        0.1277
+      ],
+      [
+        0.37067,
+        0.68322,
+        0.35808
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.76,
+        36.65,
+        6.03
+      ],
+      [
+        9.09,
+        32.94,
+        7.62
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 26.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 58.02,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.81,
+      "右手独持": 53.43
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2552,
+      "右手独持": 0.2551
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.249,
+    "orientation_error_deg": 2.67,
+    "peak_wrist_Nm": [
+      [
+        0.31146,
+        0.38531,
+        0.16016
+      ],
+      [
+        0.40465,
+        0.43969,
+        0.17583
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.55,
+        36.65,
+        6.03
+      ],
+      [
+        6.97,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 27.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.18,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.99,
+      "右手独持": 53.06
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2651,
+      "右手独持": 0.2649
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 2.522,
+    "orientation_error_deg": 1.24,
+    "peak_wrist_Nm": [
+      [
+        0.16908,
+        0.38008,
+        0.13099
+      ],
+      [
+        0.37398,
+        0.68667,
+        0.3664
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.48,
+        36.65,
+        6.03
+      ],
+      [
+        9.15,
+        32.94,
+        7.46
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 27.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 57.85,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.78,
+      "右手独持": 53.38
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.265,
+      "右手独持": 0.2649
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.282,
+    "orientation_error_deg": 2.65,
+    "peak_wrist_Nm": [
+      [
+        0.30279,
+        0.38378,
+        0.16441
+      ],
+      [
+        0.40008,
+        0.44223,
+        0.18205
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.61,
+        36.65,
+        6.03
+      ],
+      [
+        7.0,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 28.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 58.27,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.96,
+      "右手独持": 52.96
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2749,
+      "右手独持": 0.2747
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.87,
+    "placement_error_mm": 2.646,
+    "orientation_error_deg": 1.37,
+    "peak_wrist_Nm": [
+      [
+        0.18146,
+        0.38137,
+        0.12875
+      ],
+      [
+        0.47289,
+        0.70266,
+        0.3484
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.52,
+        36.65,
+        6.03
+      ],
+      [
+        11.44,
+        32.94,
+        6.84
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 28.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 57.68,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.75,
+      "右手独持": 53.35
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.2748,
+      "右手独持": 0.2747
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.285,
+    "orientation_error_deg": 2.5,
+    "peak_wrist_Nm": [
+      [
+        0.3311,
+        0.38293,
+        0.16674
+      ],
+      [
+        0.39592,
+        0.44822,
+        0.18368
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        4.79,
+        36.65,
+        6.03
+      ],
+      [
+        6.97,
+        32.94,
+        4.57
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": -1.0,
+    "mass_g": 31.0,
+    "passed": true,
+    "failures": {},
+    "peak_height_mm": 56.42,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.87,
+      "右手独持": 52.9
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3042,
+      "右手独持": 0.3041
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 99.88,
+    "placement_error_mm": 3.126,
+    "orientation_error_deg": 1.85,
+    "peak_wrist_Nm": [
+      [
+        0.17218,
+        0.38159,
+        0.1329
+      ],
+      [
+        0.40444,
+        0.64162,
+        0.2936
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        2.52,
+        36.65,
+        6.03
+      ],
+      [
+        12.07,
+        32.94,
+        6.85
+      ]
+    ]
+  },
+  {
+    "pads": false,
+    "initial_offset_x_mm": 1.0,
+    "mass_g": 31.0,
+    "passed": false,
+    "failures": {
+      "放置误差超限": "右手撤离"
+    },
+    "peak_height_mm": 57.08,
+    "solo_s": {
+      "左手独持": 0.8,
+      "右手独持": 0.8
+    },
+    "min_solo_height_mm": {
+      "左手独持": 55.66,
+      "右手独持": 53.27
+    },
+    "mean_solo_support_N": {
+      "左手独持": 0.3043,
+      "右手独持": 0.3041
+    },
+    "peak_gripper_Nm": [
+      0.65,
+      0.65
+    ],
+    "airborne_bilateral_pct": 100.0,
+    "placement_error_mm": 5.321,
+    "orientation_error_deg": 2.38,
+    "peak_wrist_Nm": [
+      [
+        0.36453,
+        0.38306,
+        0.17094
+      ],
+      [
+        0.44708,
+        0.45397,
+        0.19624
+      ]
+    ],
+    "peak_wrist_deg_s": [
+      [
+        5.12,
+        36.65,
+        6.03
+      ],
+      [
+        7.89,
+        32.94,
+        4.57
+      ]
+    ]
+  }
+]
